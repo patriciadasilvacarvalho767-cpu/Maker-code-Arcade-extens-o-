@@ -1,0 +1,16 @@
+{
+    "name": "Game Boy",
+    "description": "Extensão Game Boy",
+    "license": "MIT",
+    "version": "1.0.0",
+    "dependencies": {
+        "device": "*"
+    },
+    "files": [
+        "main.ts"
+    ],
+    "supportedTargets": [
+        "arcade"
+    ],
+    "preferredEditor": "blocksprj"
+}
