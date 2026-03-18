@@ -32,5 +32,25 @@ namespace gameBoy {
             }
         }
         sprite.setImage(newImg)
+    }/**
+     * Ativa o localizador de coordenadas X e Y
+     */
+    //% block="ativar localizador de coordenadas"
+    //% weight=90
+    export function ativarLocalizador(): void {
+        let cursor = sprites.create(img`
+            . f .
+            f f f
+            . f .
+        `, SpriteKind.Player)
+        cursor.setPosition(80, 60)
+        cursor.z = 100
+        game.onUpdate(function () {
+            if (controller.left.isPressed()) cursor.x -= 1
+            if (controller.right.isPressed()) cursor.x += 1
+            if (controller.up.isPressed()) cursor.y -= 1
+            if (controller.down.isPressed()) cursor.y += 1
+            console.log("X:" + cursor.x + " Y:" + cursor.y)
+        })
     }
 }
